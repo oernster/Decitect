@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What's new in Decitect: release history</title>
+<meta name="description" content="Decitect's release history: the move pulse and a map that reads authority and contest apart, the rename from Fulcrum, files refused cleanly, authority priced by scale, matrix structures and a guide for every level.">
+<meta name="author" content="Oliver Ernster">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0d0f12">
+<link rel="canonical" href="https://decitect.com/whats-new.html">
+<meta property="og:locale" content="en_GB">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Decitect">
+<meta property="og:title" content="What's new in Decitect: release history">
+<meta property="og:description" content="Decitect's release history: the move pulse and a map that reads authority and contest apart, the rename from Fulcrum, files refused cleanly, authority priced by scale, matrix structures and a guide for every level.">
+<meta property="og:url" content="https://decitect.com/whats-new.html">
+<meta property="og:image" content="https://decitect.com/assets/screenshots/play-board.png">
+<meta property="og:image:width" content="3439">
+<meta property="og:image:height" content="1389">
+<meta property="og:image:alt" content="The Decitect board scoring an organisation&#x27;s structure">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="What's new in Decitect: release history">
+<meta name="twitter:description" content="Decitect's release history: the move pulse and a map that reads authority and contest apart, the rename from Fulcrum, files refused cleanly, authority priced by scale, matrix structures and a guide for every level.">
+<meta name="twitter:image" content="https://decitect.com/assets/screenshots/play-board.png">
+<meta name="twitter:image:alt" content="The Decitect board scoring an organisation&#x27;s structure">
+<link rel="icon" type="image/png" href="assets/decitect.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="styles.css?v=a530702e5f">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Decitect", "item": "https://decitect.com/"}, {"@type": "ListItem", "position": 2, "name": "What's new in Decitect: release history", "item": "https://decitect.com/whats-new.html"}]}</script>
+<script>window.goatcounter = {path: function (p) { return location.host + p }}</script>
+<script data-goatcounter="https://oernster.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="./">
+      <img width="256" height="256" src="assets/decitect.png" alt="Decitect icon">Decitect</a>
+    <nav class="nav-links">
+      <a href="tool.html">The tool</a>
+      <a href="why.html">Why</a>
+      <a href="model.html">The model</a>
+      <a href="./#books">The books</a>
+      <a href="whats-new.html">What's New</a>
+      <a href="download.html">Download</a>
+      <a href="https://github.com/oernster/Decitect">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section id="whats-new">
+    <div class="container prose">
+      <div class="eyebrow">Changelog</div>
+      <h1 class="section-title">What's new</h1>
+      <p class="section-sub">Recent releases have focused on the board telling you what happened and on the name.
+        Fulcrum became Decitect, with your settings and last session carried across. The release before
+        that hardened every file the app reads, so a damaged one is kept aside rather than lost. The
+        newest shows where every move landed, reads authority and contest apart on the map and nearly
+        halves the Windows download. Earlier releases priced authority by the size it governs, modelled
+        matrix structures and turned the guide into a plan for every level of the organisation.</p>
+
+      <div class="changelog">
+
+        <div class="feature cl-entry">
+          <span class="dl-version">v<!--VERSION-->5.1.0<!--/VERSION--></span>
+          <h3>See where every move landed</h3>
+          <ul>
+            <li>After each move the boxes it acted on glow three times in sky blue, then fade. A move on the teams inside a department now pulses the department's box on the drill map too, where the previous release marked nothing</li>
+            <li>A new Show last move button beside Take a move back plays the pulse again whenever you want to find it</li>
+            <li>A box's border now always shows authority: amber where teams escalate, shading to green as more of them decide locally. Contested ownership has its own violet marker with a count of contested teams</li>
+            <li>A colour key under the take-back buttons names every colour on the map. The ring under the pointer or keyboard cursor is now neutral grey, so an escalating box no longer looks as though it has authority</li>
+            <li>The Windows installer falls from 88.7 MB to 47.1 MB: the packages leave out the parts of Qt the app never loads and the book covers ship at the size they are drawn</li>
+            <li>The website opens with the Decision Architecture series, has a page for a broken link and counts page loads with GoatCounter. The app's only network call is still the update check</li>
+          </ul>
+        </div>
+
+        <div class="feature cl-entry">
+          <span class="dl-version">v5.0.0</span>
+          <h3>Fulcrum is now Decitect</h3>
+          <ul>
+            <li>Same application, new name: Decitect, Decision Architecture Organisational Software. The model, the board and the guide are unchanged; the website is now decitect.com</li>
+            <li>On first launch your Fulcrum settings and last session move across. If the move fails Decitect keeps reading the old folder, so nothing is lost; saved organisations and exported plans open as before</li>
+            <li>On Windows the setup offers, ticked by default, to remove Fulcrum once Decitect is installed, taking only what provably belonged to Fulcrum. A Fulcrum icon pinned to the taskbar needs pinning again</li>
+            <li>On macOS and Linux Decitect installs alongside Fulcrum; remove the old copy afterwards</li>
+            <li>The donate button now goes to Decitect's own payment page</li>
+          </ul>
+        </div>
+
+        <div class="feature cl-entry">
+          <span class="dl-version">v4.6.0</span>
+          <h3>Damaged files refused cleanly; cancelling the guide frees your processor</h3>
+          <ul>
+            <li>A saved session whose move record could not be read used to restore without it, so the next save lost the moves unseen. The file is now kept aside first and a message on launch says what was lost and where the original was kept</li>
+            <li>A saved file of the wrong shape is kept aside with a message instead of failing the launch</li>
+            <li>A plan file that will not read or replay is refused with one message naming the problem, down to the first move that fails; your current session stays exactly as it was</li>
+            <li>An organisation carrying impossible values is refused with a clear error. Before, such a team could pass every check and score a perfect 100</li>
+            <li>Cancelling a guide build on a large organisation now ends the worker processes it started, so your processor cores are free straight away</li>
+            <li>The promise that the update check is the app's only connection is now checked automatically every time the app is tested</li>
+          </ul>
+        </div>
+
+        <div class="feature cl-entry">
+          <span class="dl-version">v4.5.0</span>
+          <h3>A donate button and a sturdier update check</h3>
+          <ul>
+            <li>A donate button sits in the header beside the light and dark toggle, reachable from the keyboard. It hands the payment page to your browser; the app opens no connection for it. The app stays free with nothing held back</li>
+            <li>A commercial licence for my own code is now available alongside the open-source licences</li>
+            <li>Closing the window while an update check was still waiting could raise an error on a background thread; the late answer is now quietly dropped</li>
+            <li>The documentation now claims only what holds: a generated level seeks a great move rather than guaranteeing one and the sensitivity sweep is given at its true size of 36 configurations</li>
+            <li>The site's tool and model pages are split into a page for each part, with old links still landing in the right place</li>
+          </ul>
+        </div>
+
+        <div class="feature cl-entry">
+          <span class="dl-version">v4.4.0</span>
+          <h3>An update check that respects you</h3>
+          <ul>
+            <li>A few seconds after launch and then once a day while it stays open, the app asks GitHub's releases API whether a newer version exists. Download opens the right file for your platform, Skip This Version silences that version and Later closes the prompt until the next check</li>
+            <li>Help's Check for updates now runs a real check and reports every outcome, including an honest failure when GitHub cannot be reached. It ignores a skipped version, so a release you declined stays reachable</li>
+            <li>Only a formally published release can prompt; a failed automatic check says nothing and the request carries nothing about you or your organisations. The Flatpak now carries the network permission this needs</li>
+          </ul>
+        </div>
+
+        <div class="feature cl-entry">
+          <span class="dl-version">v4.3.0</span>
+          <h3>Every explanatory surface reads itself</h3>
+          <ul>
+            <li>A signal's definition holds still on open, then reads itself down at the glossary's pace when it overflows, holds at the end and rewinds</li>
+            <li>The guide's move list now reads itself just as the board's does. Scrolling, dragging the scrollbar or tabbing onto a move pauses it; it picks up from wherever you left it</li>
+            <li>Both use the one shared reading pace, so no dialog feels faster or slower than its neighbours</li>
+          </ul>
+        </div>
+
+        <div class="feature cl-entry">
+          <span class="dl-version">v4.2.0</span>
+          <h3>Your work reopens where you left it; a bad file is never overwritten</h3>
+          <ul>
+            <li>The app now reopens on the section you were drilled into instead of the whole organisation</li>
+            <li>A move you play is now ringed on the map, on the complete picture and the drill map alike; taking a move back marks the one before it</li>
+            <li>A saved organisation that will not load used to be overwritten by a fresh session within seconds. It is now moved aside first and the app says what happened and where the file went</li>
+            <li>Asking the uninstaller to remove your settings removed nothing, because it looked in the wrong folder. The two now agree</li>
+            <li>Dependency arrows meet the edge of the box they point at from any angle; boxes on the exported presentation's map are sized to their text instead of spilling past the border</li>
+            <li>The presentation button moves to the centre beside the move record and a new presentation opens in your browser</li>
+            <li>Every button wears the same raised background. The Windows installer is now held to the same tests and size limits as the application</li>
+          </ul>
+        </div>
+
+        <div class="feature cl-entry">
+          <span class="dl-version">v4.1.0</span>
+          <h3>The presentation judges each move in its own frame</h3>
+          <ul>
+            <li>A move inside one unit now carries a second verdict scored within that unit, so a repair that is good where it lives no longer reads as neutral at whole-organisation scale</li>
+            <li>A rationale names a signal as easing only when its shown value actually changes, ending lines like "Rework rate falls 46% to 46%"</li>
+            <li>The Flatpak now ships the provenance icon and the calibration examples, so Open example organisation works on Linux as it does elsewhere</li>
+            <li>The macOS icon now carries the same glow as the Windows and Linux builds</li>
+          </ul>
+        </div>
+
+        <div class="feature cl-entry">
+          <span class="dl-version">v4.0.0</span>
+          <h3>Authority priced by scale</h3>
+          <ul>
+            <li>The score now prices concentrated authority by the size it governs: up to 150 people it costs under a third of its flat price, rising to parity by 200 and growing with population to a cap above that. A structure with local authority everywhere scores the same at any size; contest keeps its full price at every scale</li>
+            <li>Escalations now load the authority that resolves them, a dependency between sovereign teams with no shared roof is priced and a hub many teams wait on costs what its queue costs</li>
+            <li>Two new signals, centre escalation load and unowned interfaces, make the new pricing visible; the glossary explains the new terms</li>
+            <li>The board opens on the complete picture of the organisation; click any section to drill straight in. Both maps zoom with corner buttons or the + and - keys</li>
+            <li>The app icon opens the move record: every move to date with the organisation before and after it. A golden mark beside it opens What grounds the numbers, every coefficient with its source</li>
+            <li>The guide opens on the fixed plan, builds growth only when asked, runs on every core and can be cancelled. On the shipped six-thousand-person example it falls from about a minute to nine seconds</li>
+            <li>Light and dark themes, an Organisation menu, icon header buttons and scores shown to three decimals, so a small honest gain is visible</li>
+            <li>Help content, long move lists and tall pictures read themselves down slowly, pausing whenever you take over</li>
+            <li>Contested reads violet instead of red, which stays distinct for red-green colour-blind readers</li>
+            <li>A calibration harness and example organisations ship with the app; the installer asks before touching a running app</li>
+          </ul>
+        </div>
+
+        <div class="feature cl-entry">
+          <span class="dl-version">v3.0.0</span>
+          <h3>Matrix structures, a guide for every level and a record that survives</h3>
+          <ul>
+            <li>Authority claims model matrix and dual reporting: another actor asserting the right to decide for a team, priced by the same engine as everything else. An organisation without claims scores exactly as before</li>
+            <li>New moves: resolve authority to one accountable owner, downgrade a claim to a consulted dependency and impose a matrix overlay, the new standing blunder</li>
+            <li>Contested ownership is a fifth watched signal, shown on the map, the complete picture and the exported map</li>
+            <li>The guide plans every level of the organisation at once as a tree. Leaf lines compose into an honest whole-organisation before and after; a line that would cost the whole is flagged and left out</li>
+            <li>Move history survives closing the app: Take a move back reaches into earlier runs and the presentation covers the whole record</li>
+            <li>Dependency lines on the complete picture route round unrelated boxes and hop where they cross</li>
+            <li>The site gains What grounds the score, publishing every coefficient with its provenance, together with a sensitivity sweep</li>
+          </ul>
+        </div>
+
+        <div class="feature cl-entry">
+          <span class="dl-version">v2.0.0</span>
+          <h3>A two-pane organisation editor you can reopen</h3>
+          <ul>
+            <li>Model my organisation is now a two-pane editor: units nest to any depth with teams as the leaves, an inspector for the selected item and a live rollup in the footer</li>
+            <li>It builds like a file explorer: add, retype or drag to move and reorder, with Ctrl held to copy. An illegal drop shows the forbidden cursor</li>
+            <li>Edit my org reopens the current organisation fully populated whatever its origin; the model autosaves and is restored on the next launch</li>
+            <li>A dependency can now link any two items, unit to unit or across levels. Play this level scores the top level as its own frame</li>
+            <li>Leads and owners are never blank, terms carry plain-language tooltips and counts pluralise correctly everywhere</li>
+            <li>A three-state ring: none at rest, green when hovered or focused, red when disabled. Scoring is unchanged</li>
+          </ul>
+        </div>
+
+        <div class="feature cl-entry">
+          <span class="dl-version">v1.4.3</span>
+          <h3>A simulation tool, not a sandbox</h3>
+          <ul>
+            <li>Every mention of Sandbox is now Simulation Tool, from the window title and About box to the installer and the Linux desktop entry. The model and the app's behaviour are unchanged</li>
+            <li>The site carries new board and guide screenshots</li>
+          </ul>
+        </div>
+
+        <div class="feature cl-entry">
+          <span class="dl-version">v1.4.2</span>
+          <h3>Drilled-in moves reach the export</h3>
+          <ul>
+            <li>A plan played while focused on a section could export empty; the presentation and the JSON plan now carry every move</li>
+            <li>Help gains Check for updates, which opens the releases page in your browser</li>
+          </ul>
+        </div>
+
+        <div class="feature cl-entry">
+          <span class="dl-version">v1.4.1</span>
+          <h3>Fulcrum, the Decision Architecture model in your hands</h3>
+          <ul>
+            <li>Model an organisation's teams, dependencies and workload, score its structural health from 0 to 100 and play structural moves judged from blunder to great</li>
+            <li>A guide lays out a move-by-move line to a stronger score; Take a move back steps through what you have played</li>
+            <li>Export a plan as JSON to resume later or as a self-contained HTML presentation to share</li>
+            <li>Local-first with no account, reachable entirely from the keyboard, with installers for Windows, macOS and Linux</li>
+            <li>The move note under the map now scrolls instead of being clipped on a short screen</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="cta">
+        <a class="btn btn-ghost" href="https://github.com/oernster/Decitect/releases">View all releases on GitHub</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="container footer-inner">
+    <div>
+      <strong>Decitect</strong>: Decision Architecture Organisational Software<br>
+      (c) Oliver Ernster · Local-first · GPL-3.0 + LGPL-3.0 · v<!--VERSION-->5.1.0<!--/VERSION-->
+    </div>
+    <div class="footer-links">
+      <a href="https://github.com/oernster/Decitect/releases">Releases</a>
+      <a href="https://github.com/oernster/Decitect">GitHub</a>
+      <a href="https://www.crankthecode.com/books">The books</a>
+      <a href="https://www.crankthecode.com/">crankthecode.com</a>
+      <a href="https://ernster.dev">More of my work</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

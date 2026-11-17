@@ -193,6 +193,14 @@ section.alt {
 .gateways .feature { display: flex; flex-direction: column; }
 .gateways .feat-cta { margin-top: auto; padding-top: 20px; }
 
+/* The release history (whats-new.html): one card per release, newest first,
+   stacked in a single column. The version pill reuses .dl-version. */
+.changelog { display: grid; gap: 18px; }
+.cl-entry h3 { margin: 14px 0 10px; }
+.prose .cl-entry ul { font-size: 15px; max-width: none; margin: 0; }
+.prose .cl-entry li { margin-bottom: 8px; }
+.prose .cl-entry li:last-child { margin-bottom: 0; }
+
 /* Where a detail page sits: its hub, then itself. The section after it gives
    up most of its top padding, since the trail already opens the page. */
 .crumb {
