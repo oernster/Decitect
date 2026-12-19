@@ -35,7 +35,10 @@ _CREDITS = (
         "Licence (development).</li>"
     ),
     "<li><b>Pillow</b> - MIT-CMU Licence (icon build).</li>",
-    "<li><b>Nuitka</b> - Apache-2.0 Licence (Windows and macOS packaging).</li>",
+    (
+        "<li><b>Nuitka</b> - AGPL-3.0 with the Runtime Library Exception "
+        "(Windows and macOS packaging).</li>"
+    ),
     "<li><b>create-dmg</b> - MIT Licence (macOS disk image).</li>",
 )
 
