@@ -12,7 +12,7 @@ It is small and the contract is honest (the docstring says the composition root 
 
 **Blocked on an owner decision.** 24 of the 60 UI modules import `ui_scale` directly and everything sized flows through them; the UI is outside the coverage gate, so threading an injected value object through them is a wide, behaviour-neutral edit whose only verification is by eye on a real window. The direction is settled; the appetite for that edit (and when to spend it) is not. It stays open until the owner says to spend it.
 
-## 2. The UI layer is 8789 lines with no coverage and some of it is not UI
+## 2. The UI layer is 8809 lines with no coverage and some of it is not UI
 
 `.coveragerc` omits `*/ui/*` wholesale, which `TESTING.md` documents as deliberate. For painting, layout and Qt wiring that is correct and matches every other project here.
 
@@ -30,14 +30,14 @@ It has not been run against a real Nuitka standalone build. Under freezing, each
 
 With ruff 0.15.22 (the repo venv's), `ruff check .` passes clean and exits zero; that is ruff's default selection (E4, E7, E9 and F) doing very little work. `requirements-dev.txt` pins `ruff==0.15.22`, so a fresh install runs the same rules. Moving the pin to 0.16 is its own piece of work: ruff 0.16.0 widens its default selection and the same command reports 11 findings and exits 1 (nine `I001` unsorted import blocks, one `UP035` and one `SIM117`, all auto-fixable), across `main_window.py`, `complete_map_painter.py`, `github_release_source.py`, four installer modules and four test modules, which would be cleared in the commit that moves the pin.
 
-Run with `--select ALL` under ruff 0.15.22 the repository reports **5415 findings**, of which 337 are auto-fixable with `--fix` and a further 1035 sit behind `--unsafe-fixes`. The largest families:
+Run with `--select ALL` under ruff 0.15.22 the repository reports **5417 findings**, of which 338 are auto-fixable with `--fix` and a further 1035 sit behind `--unsafe-fixes`. The largest families:
 
 | Rule | Count | What it is |
 |---|---|---|
 | `S101` | 1380 | `assert` (every assertion in the suite; noise, not debt) |
 | `ANN001`, `ANN201`, `ANN202` | 1339 | missing type annotations |
-| `D1xx`, `D4xx` | 1032 | missing and non-imperative docstrings |
-| `COM812` | 294 | missing trailing comma (auto-fixable) |
+| `D1xx`, `D4xx` | 1033 | missing and non-imperative docstrings |
+| `COM812` | 295 | missing trailing comma (auto-fixable) |
 | `FBT003` | 290 | boolean positional argument in a call |
 | `TC001`, `TC002`, `TC003` | 161 | imports that could move under `TYPE_CHECKING` |
 | `T201` | 105 | `print` (the analysis and build scripts, by design) |
@@ -69,7 +69,7 @@ These look like candidates but are correct as they stand; changing them would re
 - **The delivery scripts' length** (`builddmg.py` 634, `buildexe.py` 331, `buildinstaller.py` 325). These are linear recipes read top to bottom and are exempt from the module cap by design. Do not raise length against them. The installer under `installer/` is not one of these: it is a second application and is held to the cap.
 - **The coverage omissions of `main.py`, `shared/resources.py`, `application/interfaces.py` and `version.py`.** Composition root, resource path resolution, Protocol declarations and a version reader. Nothing there is a decision; testing them would test the language.
 - **The coverage omissions of the installer's Qt and side-effect modules** (`app.py`, `installer_bundle.py`, `installer_lifecycle.py`, `installer_ops.py`, `installer_startup.py`, `installer_theme.py`, `installer_widgets.py`, `installer_window.py`). The decisions were lifted into `installer_logic.py` and the command text it produces into `installer_scripts.py`, both gated at 100%; what remains is widgets, a registry and subprocess edge plus the composition that wires them. Testing `installer_ops.py` would mean writing to the real HKCU hive.
-- **`docs/` being hand-maintained with no generator.** The generator that used to write `docs/index.html` was retired because it had diverged: it emitted a single page with no navigation while the live site carries ten further hand-written pages. The site is authored, not built. Do not reintroduce a generator without teaching it the whole page set.
+- **`docs/` being hand-maintained with no generator.** The generator that used to write `docs/index.html` was retired because it had diverged: it emitted a single page with no navigation while the live site carries eleven further hand-written pages. The site is authored, not built. Do not reintroduce a generator without teaching it the whole page set.
 - **`VERSION` as the only real version string, with `stamp_version.py` writing the delimited tokens into the `docs/` site.** The apparent duplication is generated, not maintained. No documentation outside the site carries version data.
 - **Only `buildexe.py` and `buildinstaller.py` calling `stamp_version.main()`.** `builddmg.py` and `build_flatpak.sh` deliberately do not stamp. The app reads `VERSION` at runtime and every build bundles it, so About is right on every platform. The site is committed files published from `main`, stamped when the version is bumped. Stamping from the macOS and Linux builds would rewrite tracked files on a machine that is not making the release commit.
 - **The 49 tracked PNGs.** Each image has one source and the copies are generated from it. `generate_icons.py` emits the app icon set and its provenance kin from `decitect.png`; `generate_button_icons.py` draws the header icons and writes the app's render of the donate mark from `assets/donate.png` (the site's copy is the shared mark, not generated); the book covers are held to the height the app draws them under `assets/books`, while the site keeps its own copies under `docs/`; the stepper arrows, the site's touch icon and the site screenshots are single files. This is the single-master rule working, not asset sprawl.
