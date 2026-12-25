@@ -9,11 +9,13 @@ application itself.
 The Application
 --------------
 
-The bundled application, Decitect (Decision Architecture Organisational Software), is licensed under the GNU
-Lesser General Public License, version 3.0 (LGPL-3.0). The full text of that
-licence is provided alongside this installer in the LICENSE file and can also
-be viewed from the installer's "Licence" button. Your rights to use, study,
-share and modify Decitect are governed by that licence.
+The bundled application, Decitect (Decision Architecture Organisational
+Software), is distributed under two licences. The model is under the GNU
+General Public License, version 3.0 (GPL-3.0). The user interface is under the
+GNU Lesser General Public License, version 3.0 (LGPL-3.0). The LICENSE file
+says which part is which; the full texts are in LICENSE-GPL-3.0.txt and
+LICENSE-LGPL-3.0.txt. Your rights to use, study, share and modify Decitect are
+governed by those licences.
 
   Copyright (c) 2026 Oliver Ernster
 
@@ -35,5 +37,5 @@ Removal
 -------
 
 You can remove Decitect at any time from Windows "Apps & features" or by running
-this installer again and choosing Uninstall. Your saved games and settings are
+this installer again and choosing Uninstall. Your settings and saved session are
 kept unless you explicitly ask for them to be removed.

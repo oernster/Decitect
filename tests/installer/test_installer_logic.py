@@ -113,7 +113,7 @@ def test_the_install_path_falls_back_to_the_home_directory(tmp_path):
 def test_the_state_directory_sits_in_the_home_directory(tmp_path):
     # Not under LocalAppData: the application writes its settings and its
     # session autosave to a dot-directory in the user's home; the
-    # uninstaller has to remove that one or its offer to remove saved games
+    # uninstaller has to remove that one or its offer to remove the saved session
     # is a false statement.
     home = tmp_path / "home"
     assert logic.state_dir(home).parent == home

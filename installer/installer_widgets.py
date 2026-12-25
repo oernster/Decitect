@@ -343,13 +343,13 @@ class UninstallDialog(QDialog):
 
         message = QLabel(
             f"Remove {APP_DISPLAY_NAME} and its shortcuts from this PC? Your "
-            "saved games are kept unless you tick the box below."
+            "settings and saved session are kept unless you tick the box below."
         )
         message.setWordWrap(True)
         layout.addWidget(message)
 
         self._remove_settings = QCheckBox(
-            f"Also remove my {APP_DISPLAY_NAME} settings and saved games"
+            f"Also remove my {APP_DISPLAY_NAME} settings and saved session"
         )
         layout.addWidget(self._remove_settings)
 

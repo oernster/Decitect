@@ -60,7 +60,7 @@ _SHORTCUT_EXT = ".lnk"
 # Per-user state directory the application actually writes: its settings and
 # the session autosave, both under a dot-directory in the user's home rather
 # than under LocalAppData. This MUST match the app's own directory name or the
-# uninstaller's "also remove my settings and saved games" removes nothing and
+# uninstaller's "also remove my settings and saved session" removes nothing and
 # says otherwise. tests/installer/test_state_dir.py pins the two together.
 _STATE_DIR_NAME = ".decitect"
 
